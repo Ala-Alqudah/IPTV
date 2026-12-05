@@ -11,9 +11,6 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f
 #EXTINF:-1 tvg-id="" tvg-name="MBC 4" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC 4
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Aflam" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Aflam
-http://media.islamexplained.com:1935/live/_definst_mp4:ahme.stream/playlist.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="MBC IRAQ" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC IRAQ
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
 
@@ -44,7 +41,7 @@ https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Alhaqeqa Aldawlia " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Alhaqeqa Aldawlia
 https://ghaasiflu.online/alhqeqa/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Roya " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Roya 2
+#EXTINF:-1 tvg-id="" tvg-name="Roya " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Roya Palistin
 https://fast.kwikmotion.com/roya/roya_palestine/playlist/kmfast_3.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Roya " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Roya
@@ -58,12 +55,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlis
 
 #EXTINF:-1 tvg-id="" tvg-name="Al-Souriya TV" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Al-Souriya TV
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="LBC" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MTV -LEBNAN
-https://list.iptvcat.net/my_list/s/68ad0a380aafa5ecb8f24179e753a761.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="LBC" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",LBC
-https://list.iptvcat.net/my_list/s/3644f23cac8e4c047f80a6db4b936f47.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="AL-JAZEERA" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",AL-JAZEERA
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8

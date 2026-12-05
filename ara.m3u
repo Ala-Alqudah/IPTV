@@ -1,0 +1,60 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="MBC 1" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC 1
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="MBC 3" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC 3
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="MBC 4" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC 4
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="MBC 5" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC 5
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="MBC IRAQ" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC IRAQ
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="MBC EGY 2" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC EGY 2
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="MBC EGY " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC EGY 
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="MBC DRAMA " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC DRAMA
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="MBC + " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC +
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="JORDAN SPORT " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",JORDAN SPORT
+https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="JORDAN KITCHEN " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",JORDAN KITCHEN
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="JORDAN " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",JORDAN
+https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="JORDAN DRAMA " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",JORDAN DRAMA
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="SYRIA" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",SYRIA
+https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="ROTANA CIMA KSA" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",ROTANA CIMA KSA
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Al-Souriya TV" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Al-Souriya TV
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Al-QURAN" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Al-QURAN
+https://ktvlive.online/stream/hls/ch1.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="KHALIJIAH" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",KHALIJIAH
+https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="AL-JAZEERA" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",AL-JAZEERA
+https://live-hls-web-aja.getaj.net/AJA/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="DW" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",DW
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8

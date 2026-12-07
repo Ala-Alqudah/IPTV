@@ -68,6 +68,9 @@ https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DW" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",DW 
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="Criminal" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Criminal
+https://jmp2.uk/plu-66177d18c8311c0008d077d0.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="Bein sport 1" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",BeIn sport 1
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709511.m3u8
 

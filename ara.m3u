@@ -11,6 +11,9 @@ https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m
 #EXTINF:-1 tvg-id="" tvg-name="Al-Hayat " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Al-Hayat
 https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="Nile Drama " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Nile Drama
+http://185.9.2.18/chid_352/index.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="KSA " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",KSA
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
 
@@ -55,6 +58,9 @@ https://ghaasiflu.online/alhqeqa/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="SYRIA" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Syria
 https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="SYRIA 2" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Syria 2
+https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="ROTANA CIMA KSA" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",ROTANA CIMA KSA
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8

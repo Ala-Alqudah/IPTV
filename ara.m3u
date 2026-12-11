@@ -90,5 +90,9 @@ https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DW" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",DW 
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="DMC دراما" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",DMC دراما
+https://dynaman-or-4.slg.dishtech.org/manifest/974/widevine/video/F8Bo7rpPQfObm5v8nmU1ew/1797030215/43/p-cdn4-810-cg14-linear-cbd46b77.movetv.com/vid04.m3u8?location_zip=01801&device_model=Chrome&os_name=Windows&dma=506&playback_delay=43&support_mode=false&ad_tracking_allowed=true&account_status=prospect&plan_type=freestream&client_session_id=c978fc63-92aa-4897-cece-0c072507442b&device_name=browser&qvt=https%3A//cbd46b77.cdn.cms.movetv.com/playermetadata/sling/v1/api/channels/ee33996123ba4208a92a25cd63fa4ab6/20261211230000/schedule.qvt&brand=sling&os_version=10&subscriber_id=602d6dc0-f5b6-11f1-a3d2-f07a4f8d5adc&profile_type=admin
+
+
 
 

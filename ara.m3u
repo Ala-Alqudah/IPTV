@@ -2,8 +2,8 @@
 #EXTINF:-1 tvg-id="" tvg-name="Al-Quran Alkareem" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Al-Quran Alkareem
 http://m.live.net.sa:1935/live/quran/gmswf.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Al-suna Anabweeh " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Al-suna Anabweeh
-http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sama Dubai " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Sama Dubai
+http://222222.to:2095/5c8380a40794/70a7816b5b32/2091
 
 #EXTINF:-1 tvg-id="" tvg-name="Iqra " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Iqra
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
@@ -29,6 +29,9 @@ https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="MBC 1" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC 1
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="MBC 2" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC 2
+http://222222.to:2095/5c8380a40794/70a7816b5b32/1947
+
 #EXTINF:-1 tvg-id="" tvg-name="MBC 4" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC 4
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
 
@@ -46,6 +49,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6
 
 #EXTINF:-1 tvg-id="" tvg-name="MBC + " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC Drama+
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Roya" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Roya
+http://222222.to:2095/5c8380a40794/70a7816b5b32/81346
 
 #EXTINF:-1 tvg-id="" tvg-name="JORDAN SPORT " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Jordan Sport
 https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
@@ -65,18 +71,29 @@ https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="JORDAN song " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Jordan Song
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8
 
-
 #EXTINF:-1 tvg-id="" tvg-name="SYRIA" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Syria
 https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="SYRIA 2" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Syria 2
 https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="SYRIA" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Syria Sama
+http://222222.to:2095/5c8380a40794/70a7816b5b32/7327
+
 #EXTINF:-1 tvg-id="" tvg-name="Al-Souriya TV" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Al-Souriya TV
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="ROTANA CIMA KSA" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Rotana Cinma
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Rotana Drama" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Rotana Drama
+http://222222.to:2095/5c8380a40794/70a7816b5b32/7366
+
+#EXTINF:-1 tvg-id="" tvg-name="Rotana Drama" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Rotana Comedy
+http://222222.to:2095/5c8380a40794/70a7816b5b32/9973
+
+#EXTINF:-1 tvg-id="" tvg-name="ROTANA Khalijeya" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Rotana Khalijeyah
+http://222222.to:2095/5c8380a40794/70a7816b5b32/7422
 
 #EXTINF:-1 tvg-id="" tvg-name="Al-Sharqa" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",Al-Sharqa
 https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
@@ -90,7 +107,14 @@ https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DW" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",DW 
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="MBC 2" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC 2
-http://222222.to:2095/5c8380a40794/70a7816b5b32/1947
-
+#EXTINF:-1 tvg-id="" tvg-name="AR-ART_Aflam_1" tvg-logo="https://cms123456.com/assets/uploads/files/3e7ce-aflam-1-blue.png" group-title="Saudi",AR-ART_Aflam_1
+http://222222.to:2095/5c8380a40794/70a7816b5b32/122
+#EXTINF:-1 tvg-id="" tvg-name="AR-ART_Aflam-2" tvg-logo="https://cms123456.com/assets/uploads/files/214e1-aflam-2-blue.png" group-title="Saudi",AR-ART_Aflam-2
+http://222222.to:2095/5c8380a40794/70a7816b5b32/3835
+#EXTINF:-1 tvg-id="" tvg-name="AR-ART_Cinema" tvg-logo="https://cms123456.com/assets/uploads/files/061dd-art_aflam_1.png" group-title="Saudi",AR-ART_Cinema
+http://222222.to:2095/5c8380a40794/70a7816b5b32/3836
+#EXTINF:-1 tvg-id="" tvg-name="AR-ART_Hekayat-1" tvg-logo="https://cms123456.com/assets/uploads/files/f0333-art_hekayat.png" group-title="Saudi",AR-ART_Hekayat-1
+http://222222.to:2095/5c8380a40794/70a7816b5b32/3837
+#EXTINF:-1 tvg-id="" tvg-name="AR-ART_Hekayat-2" tvg-logo="https://cms123456.com/assets/uploads/files/dcd92-1182_1.png" group-title="Saudi",AR-ART_Hekayat-2
+http://222222.to:2095/5c8380a40794/70a7816b5b32/3838
 

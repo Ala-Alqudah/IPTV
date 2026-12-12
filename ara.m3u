@@ -35,6 +35,12 @@ http://222222.to:2095/5c8380a40794/70a7816b5b32/1947
 #EXTINF:-1 tvg-id="" tvg-name="MBC 4" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC 4
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="MBC Max" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC Max
+http://222222.to:2095/5c8380a40794/70a7816b5b32/10906
+
+#EXTINF:-1 tvg-id="" tvg-name="MBC Action" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC Action
+http://222222.to:2095/5c8380a40794/70a7816b5b32/10907
+
 #EXTINF:-1 tvg-id="" tvg-name="MBC IRAQ" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",MBC Iraq
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
 
@@ -107,14 +113,6 @@ https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DW" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",DW 
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="AR-ART_Aflam_1" tvg-logo="https://cms123456.com/assets/uploads/files/3e7ce-aflam-1-blue.png" group-title="Saudi",AR-ART_Aflam_1
-http://222222.to:2095/5c8380a40794/70a7816b5b32/122
-#EXTINF:-1 tvg-id="" tvg-name="AR-ART_Aflam-2" tvg-logo="https://cms123456.com/assets/uploads/files/214e1-aflam-2-blue.png" group-title="Saudi",AR-ART_Aflam-2
-http://222222.to:2095/5c8380a40794/70a7816b5b32/3835
-#EXTINF:-1 tvg-id="" tvg-name="AR-ART_Cinema" tvg-logo="https://cms123456.com/assets/uploads/files/061dd-art_aflam_1.png" group-title="Saudi",AR-ART_Cinema
-http://222222.to:2095/5c8380a40794/70a7816b5b32/3836
-#EXTINF:-1 tvg-id="" tvg-name="AR-ART_Hekayat-1" tvg-logo="https://cms123456.com/assets/uploads/files/f0333-art_hekayat.png" group-title="Saudi",AR-ART_Hekayat-1
-http://222222.to:2095/5c8380a40794/70a7816b5b32/3837
 #EXTINF:-1 tvg-id="" tvg-name="AR-ART_Hekayat-2" tvg-logo="https://cms123456.com/assets/uploads/files/dcd92-1182_1.png" group-title="Saudi",AR-ART_Hekayat-2
 http://222222.to:2095/5c8380a40794/70a7816b5b32/3838
 

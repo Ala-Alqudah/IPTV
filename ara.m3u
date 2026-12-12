@@ -11,6 +11,12 @@ https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m
 #EXTINF:-1 tvg-id="" tvg-name="Nile Drama " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Egypt ",Nile Drama
 http://185.9.2.18/chid_352/index.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="Nile Cinema " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Egypt ",Nile Cinema
+http://222222.to:2095/5c8380a40794/70a7816b5b32/84
+
+#EXTINF:-1 tvg-id="" tvg-name="DMC " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Egypt ",Dmc
+http://222222.to:2095/5c8380a40794/70a7816b5b32/7826
+
 #EXTINF:-1 tvg-id="Maraya" tvg-logo="https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png" group-title="Maraya
 https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
 
@@ -22,6 +28,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624
 
 #EXTINF:-1 tvg-id="" tvg-name="Sbc " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Saudi ",Sbc Saudi
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Thekrayat " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Saudi ",Thekrayat
+http://222222.to:2095/5c8380a40794/70a7816b5b32/8592
 
 #EXTINF:-1 tvg-id="" tvg-name="Aflam" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title=" ",Aflam
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
@@ -100,6 +109,15 @@ http://222222.to:2095/5c8380a40794/70a7816b5b32/9973
 
 #EXTINF:-1 tvg-id="" tvg-name="ROTANA Khalijeya" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Rotana ",Rotana Khalijeyah
 http://222222.to:2095/5c8380a40794/70a7816b5b32/7422
+
+#EXTINF:-1 tvg-id="" tvg-name="Abu Dhabi TV" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Dubai ",Abu Dhabi TV
+http://222222.to:2095/5c8380a40794/70a7816b5b32/2215
+
+#EXTINF:-1 tvg-id="" tvg-name="Dubai One" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Dubai ",Dubai One
+http://222222.to:2095/5c8380a40794/70a7816b5b32/2079
+
+#EXTINF:-1 tvg-id="" tvg-name="Emarat TV" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Dubai ",Emarat TV
+http://222222.to:2095/5c8380a40794/70a7816b5b32/2089
 
 #EXTINF:-1 tvg-id="" tvg-name="Al-Sharqa" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Dubai ",Al-Sharqa
 https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8

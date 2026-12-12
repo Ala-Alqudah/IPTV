@@ -23,7 +23,7 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624
 #EXTINF:-1 tvg-id="" tvg-name="Sbc " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Saudi ",Sbc Saudi
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Aflam" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="saudi ",Aflam
+#EXTINF:-1 tvg-id="" tvg-name="Aflam" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title=" ",Aflam
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="MBC 1" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="MBC ",Mbc 1

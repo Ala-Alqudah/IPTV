@@ -113,6 +113,21 @@ https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DW" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="✅ ",DW 
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID TURKISH" tvg-logo="https://cms123456.com/assets/uploads/files/10789-shahid.jpg" group-title="SHAHID",SHAHID TURKISH
+http://222222.to:2095/5c8380a40794/70a7816b5b32/101258
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID ACTION 1" tvg-logo="https://cms123456.com/assets/uploads/files/10789-shahid.jpg" group-title="SHAHID",SHAHID ACTION 1
+http://222222.to:2095/5c8380a40794/70a7816b5b32/101259
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID ACTION 2" tvg-logo="https://cms123456.com/assets/uploads/files/10789-shahid.jpg" group-title="SHAHID",SHAHID ACTION 2
+http://222222.to:2095/5c8380a40794/70a7816b5b32/101260
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID DRAMA 1" tvg-logo="https://cms123456.com/assets/uploads/files/10789-shahid.jpg" group-title="SHAHID",SHAHID DRAMA 1
+http://222222.to:2095/5c8380a40794/70a7816b5b32/101261
+#EXTINF:-1 tvg-id="" tvg-name="Shahid Aflam 3" tvg-logo="https://cms123456.com/assets/uploads/files/10789-shahid.jpg" group-title="SHAHID",Shahid Aflam 3
+http://222222.to:2095/5c8380a40794/70a7816b5b32/101262
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID COMEDY 1" tvg-logo="https://cms123456.com/assets/uploads/files/10789-shahid.jpg" group-title="SHAHID",SHAHID COMEDY 1
+http://222222.to:2095/5c8380a40794/70a7816b5b32/101263
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID COMEDY 2" tvg-logo="https://cms123456.com/assets/uploads/files/10789-shahid.jpg" group-title="SHAHID",SHAHID COMEDY 2
+http://222222.to:2095/5c8380a40794/70a7816b5b32/101264
+
 #EXTINF:-1 tvg-id="" tvg-name="AR-ART_Hekayat-2" tvg-logo="https://cms123456.com/assets/uploads/files/dcd92-1182_1.png" group-title="Saudi",AR-ART_Hekayat-2
 http://222222.to:2095/5c8380a40794/70a7816b5b32/3838
 

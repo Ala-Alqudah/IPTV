@@ -20,6 +20,21 @@ http://222222.to:2095/5c8380a40794/70a7816b5b32/84
 #EXTINF:-1 tvg-id="" tvg-name="DMC " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Egypt ",Dmc
 http://222222.to:2095/5c8380a40794/70a7816b5b32/7826
 
+#EXTINF:-1 tvg-id="" tvg-name="DMC " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Egypt ",Dmc Drama
+http://222222.to:2095/5c8380a40794/70a7816b5b32/7825
+
+#EXTINF:-1 tvg-id="" tvg-name="Cbc " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Egypt ",Cbc Drama
+http://222222.to:2095/5c8380a40794/70a7816b5b32/118
+
+#EXTINF:-1 tvg-id="" tvg-name="AlHayat " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Egypt ",Al-Hayat
+http://222222.to:2095/5c8380a40794/70a7816b5b32/2296
+
+#EXTINF:-1 tvg-id="" tvg-name="AlHayat Drama" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Egypt ",Al-Hayat Drama
+http://222222.to:2095/5c8380a40794/70a7816b5b32/2260
+
+#EXTINF:-1 tvg-id="" tvg-name="Al Nahar Drama" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Egypt ",Al-Nahar Drama
+http://222222.to:2095/5c8380a40794/70a7816b5b32/2301
+
 #EXTINF:-1 tvg-id="Maraya" tvg-logo="https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png" group-title="Maraya
 https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
 
@@ -68,8 +83,6 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6
 #EXTINF:-1 tvg-id="" tvg-name="MBC + " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="MBC ",Mbc Drama+
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Roya" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Jordan ",Roya
-http://222222.to:2095/5c8380a40794/70a7816b5b32/81346
 
 #EXTINF:-1 tvg-id="" tvg-name="JORDAN SPORT " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Jordan ",Jordan Sport
 https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
@@ -150,3 +163,5 @@ http://222222.to:2095/5c8380a40794/70a7816b5b32/101264
 #EXTINF:-1 tvg-id="" tvg-name="AR-ART_Hekayat-2" tvg-logo="https://cms123456.com/assets/uploads/files/dcd92-1182_1.png" group-title="ART",AR-ART_Hekayat-2
 http://222222.to:2095/5c8380a40794/70a7816b5b32/3838
 
+#EXTINF:-1 tvg-id="" tvg-name="Roya" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Dubai ",Fatafeet
+http://222222.to:2095/5c8380a40794/70a7816b5b32/14788

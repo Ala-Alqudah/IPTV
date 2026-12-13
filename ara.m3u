@@ -35,8 +35,7 @@ http://222222.to:2095/5c8380a40794/70a7816b5b32/2260
 #EXTINF:-1 tvg-id="" tvg-name="Al Nahar Drama" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Egypt ",Al-Nahar Drama
 http://222222.to:2095/5c8380a40794/70a7816b5b32/2301
 
-#EXTINF:-1 tvg-id="Maraya" tvg-logo="https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png" group-title="Maraya
-https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
+
 
 #EXTINF:-1 tvg-id="" tvg-name="Kuwait " tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Kuwait ",Kuwait
 https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8
@@ -114,6 +113,9 @@ http://222222.to:2095/5c8380a40794/70a7816b5b32/7327
 #EXTINF:-1 tvg-id="" tvg-name="Al-Souriya TV" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Syria ",Al-Souriya TV
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="Al Nahar Drama" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Syria ",Maraya
+https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="ROTANA CIMA KSA" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Rotana ",Rotana Cinma
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
 
@@ -146,6 +148,9 @@ https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="DW" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Dw ",DW 
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="DW" tvg-logo="https://i.postimg.cc/26GPzG5y/ezgif-4-b96e65f7ab.png" group-title="Dw ",Nat Geo
+http://222222.to:2095/5c8380a40794/70a7816b5b32/2158
 
 #EXTINF:-1 tvg-id="" tvg-name="SHAHID ACTION 1" tvg-logo="https://cms123456.com/assets/uploads/files/10789-shahid.jpg" group-title="SHAHID",SHAHID ACTION 1
 http://222222.to:2095/5c8380a40794/70a7816b5b32/101259
